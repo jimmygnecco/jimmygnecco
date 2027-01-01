@@ -1,4 +1,3 @@
-![Emma • Public health researcher and R enthusiast](assets/emma.png)
 
 ## Hi, I’m Emma 🦋
 
@@ -6,7 +5,6 @@ I’m a Sydney-based researcher working in public health and program evaluation.
 
 When I catch myself copying the same code between projects, I turn it into a function. When I need a break from statistics, I make my editor pretty.
 
-<img src="assets/tools.png" width="600" alt="R, RStudio, tidyverse, ggplot2, lavaan and Shiny">
 
 ## What I’m building
 
@@ -14,9 +12,6 @@ When I catch myself copying the same code between projects, I turn it into a fun
 
 🎨 **[RStudio Themes](https://github.com/jimmygnecco/rstudio-themes)** · A collection of six colourful editor themes. Pick a palette below or [browse all six previews](projects/themes.md).
 
-| [🌿 Forest Fairy](projects/themes.md#forest-fairy) | [🌼 Cosmic Daisy](projects/themes.md#cosmic-daisy) | [💘 Love Signal](projects/themes.md#love-signal) |
-|:---:|:---:|:---:|
-| [![Forest Fairy](assets/forest-fairy.png)](projects/themes.md#forest-fairy) | [![Cosmic Daisy](assets/cosmic-daisy.png)](projects/themes.md#cosmic-daisy) | [![Love Signal](assets/love-signal.png)](projects/themes.md#love-signal) |
 
 ## A question I’ve worked on
 
