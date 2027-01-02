@@ -8,9 +8,9 @@ When I catch myself copying the same code between projects, I turn it into a fun
 
 ## What I’m building
 
-🧰 **[researchkit](https://github.com/jimmygnecco/researchkit)** · An R package for the little jobs that come up in every study. [See how I score questionnaires with missing responses.](projects/researchkit.md)
+🧰 **[researchkit](https://github.com/jimmygnecco/researchkit)** · An R package for the little jobs that come up in every study.
 
-🎨 **[RStudio Themes](https://github.com/jimmygnecco/rstudio-themes)** · A collection of six colourful editor themes. 
+🎨 **[RStudio Themes](https://github.com/jimmygnecco/rstudio-themes)** · A collection of colourful editor themes. 
 
 
 ## A question I’ve worked on
